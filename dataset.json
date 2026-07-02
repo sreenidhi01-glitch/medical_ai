@@ -1,0 +1,165 @@
+[
+  {
+    "input": "I have fever and headache",
+    "output": "Condition: Viral infection or flu\nAdvice: rest, drink fluids, monitor temperature\nUrgency: LOW"
+  },
+  {
+    "input": "I am vomiting and feeling weak",
+    "output": "Condition: Food poisoning\nAdvice: drink ORS, avoid solid food temporarily\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have chest pain while breathing",
+    "output": "Condition: Respiratory or cardiac issue\nAdvice: seek immediate medical attention\nUrgency: HIGH"
+  },
+  {
+    "input": "I have cough and sore throat",
+    "output": "Condition: Common cold or viral infection\nAdvice: warm fluids, salt water gargle\nUrgency: LOW"
+  },
+  {
+    "input": "I feel dizzy when standing up",
+    "output": "Condition: Low blood pressure or dehydration\nAdvice: drink water, rest slowly\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have high fever for more than 3 days",
+    "output": "Condition: Possible viral or bacterial infection\nAdvice: consult doctor immediately\nUrgency: HIGH"
+  },
+  {
+    "input": "I have stomach pain after eating",
+    "output": "Condition: Indigestion or gastritis\nAdvice: avoid spicy food, eat light meals\nUrgency: LOW"
+  },
+  {
+    "input": "I feel tired all day",
+    "output": "Condition: Fatigue or anemia\nAdvice: improve sleep and diet\nUrgency: LOW"
+  },
+  {
+    "input": "I have difficulty breathing",
+    "output": "Condition: Asthma or respiratory distress\nAdvice: seek emergency care immediately\nUrgency: HIGH"
+  },
+  {
+    "input": "I have skin rash and itching",
+    "output": "Condition: Allergy or infection\nAdvice: avoid irritants, use mild cream\nUrgency: MEDIUM"
+  },
+
+  {
+    "input": "I have severe headache on one side",
+    "output": "Condition: Migraine\nAdvice: rest in dark room, avoid noise\nUrgency: LOW"
+  },
+  {
+    "input": "I have diarrhea for 2 days",
+    "output": "Condition: Gastroenteritis\nAdvice: ORS hydration, light diet\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have swelling in legs",
+    "output": "Condition: Kidney or heart-related fluid retention\nAdvice: medical evaluation required\nUrgency: HIGH"
+  },
+  {
+    "input": "I have persistent cough at night",
+    "output": "Condition: Asthma or bronchitis\nAdvice: consult doctor if persistent\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I feel anxiety and fast heartbeat",
+    "output": "Condition: Anxiety or panic attack\nAdvice: breathing exercises, relaxation techniques\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have burning while urinating",
+    "output": "Condition: Urinary tract infection\nAdvice: consult doctor, increase water intake\nUrgency: HIGH"
+  },
+  {
+    "input": "I have nose bleeding frequently",
+    "output": "Condition: Dry air or hypertension\nAdvice: medical check recommended\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have joint pain and fever",
+    "output": "Condition: Viral infection or inflammatory disease\nAdvice: rest and medical check if severe\nUrgency: HIGH"
+  },
+  {
+    "input": "I have blurred vision and headache",
+    "output": "Condition: Eye strain or migraine\nAdvice: reduce screen time, rest eyes\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have severe stomach cramps",
+    "output": "Condition: Gastrointestinal infection\nAdvice: hydration and light diet\nUrgency: HIGH"
+  },
+
+  {
+    "input": "I feel weak and pale",
+    "output": "Condition: Anemia\nAdvice: iron-rich diet and checkup\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have constant sneezing and runny nose",
+    "output": "Condition: Allergy or cold\nAdvice: avoid dust and allergens\nUrgency: LOW"
+  },
+  {
+    "input": "I have lower back pain",
+    "output": "Condition: Muscle strain\nAdvice: rest and warm compress\nUrgency: LOW"
+  },
+  {
+    "input": "I have swelling on face",
+    "output": "Condition: Allergy or infection\nAdvice: medical consultation needed\nUrgency: HIGH"
+  },
+  {
+    "input": "I have rapid breathing and sweating",
+    "output": "Condition: Anxiety or panic attack\nAdvice: breathing exercises\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have loss of appetite",
+    "output": "Condition: Digestive issue or illness\nAdvice: eat light meals\nUrgency: LOW"
+  },
+  {
+    "input": "I have ear pain",
+    "output": "Condition: Ear infection\nAdvice: consult doctor\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have difficulty swallowing",
+    "output": "Condition: Throat infection\nAdvice: medical check recommended\nUrgency: HIGH"
+  },
+  {
+    "input": "I have high blood pressure symptoms",
+    "output": "Condition: Hypertension\nAdvice: reduce salt intake, consult doctor\nUrgency: HIGH"
+  },
+  {
+    "input": "I feel cold and shivering",
+    "output": "Condition: Fever or infection\nAdvice: rest and monitor temperature\nUrgency: LOW"
+  },
+
+  {
+    "input": "I have acne on my face",
+    "output": "Condition: Acne vulgaris\nAdvice: keep skin clean, avoid oily food\nUrgency: LOW"
+  },
+  {
+    "input": "I have pain in my knees",
+    "output": "Condition: Joint inflammation or arthritis\nAdvice: rest and medical check if persistent\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I feel nausea after eating",
+    "output": "Condition: Indigestion\nAdvice: avoid heavy meals, eat slowly\nUrgency: LOW"
+  },
+  {
+    "input": "I have swelling in throat",
+    "output": "Condition: Infection or allergy\nAdvice: seek medical attention\nUrgency: HIGH"
+  },
+  {
+    "input": "I have frequent urination",
+    "output": "Condition: Diabetes or UTI\nAdvice: medical test required\nUrgency: HIGH"
+  },
+  {
+    "input": "I have muscle cramps at night",
+    "output": "Condition: Mineral deficiency\nAdvice: hydration and magnesium intake\nUrgency: LOW"
+  },
+  {
+    "input": "I feel depressed and low mood",
+    "output": "Condition: Mental health concern\nAdvice: talk to someone, seek counseling\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have ringing in ears",
+    "output": "Condition: Tinnitus\nAdvice: avoid loud noise, medical check if persistent\nUrgency: MEDIUM"
+  },
+  {
+    "input": "I have pain in right abdomen",
+    "output": "Condition: Possible appendix or digestive issue\nAdvice: seek medical evaluation\nUrgency: HIGH"
+  },
+  {
+    "input": "I have swollen gums",
+    "output": "Condition: Gum infection\nAdvice: dental hygiene, dentist visit\nUrgency: MEDIUM"
+  }
+]
